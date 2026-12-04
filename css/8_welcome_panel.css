@@ -1,0 +1,56 @@
+.hero-right {
+    padding: 54px 42px;
+
+    border-left: 1px solid #dfdbd3;
+    background: var(--window-secondary);
+}
+
+.hero-right .eyebrow {
+    margin-bottom: 12px;
+}
+
+.welcome-title,
+.app-body > h2 {
+    margin-bottom: 14px;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(27px, 2.5vw, 38px);
+    font-weight: 400;
+    letter-spacing: -1px;
+    line-height: 1.16;
+}
+
+.welcome-copy {
+    margin-bottom: 22px;
+
+    color: #777168;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+.instruction {
+    padding: 13px 0;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    border-top: 1px solid #ddd8d0;
+}
+
+.instruction > span {
+    color: #927d5c;
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+}
+
+.instruction h3 {
+    font-size: 14px;
+}
+
+.instruction p {
+    margin-top: 3px;
+
+    color: #7b766e;
+    font-size: 12px;
+}

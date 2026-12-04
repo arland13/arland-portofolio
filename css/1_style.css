@@ -1,0 +1,59 @@
+/* ========================================
+   1. GLOBAL SETTINGS
+======================================== */
+
+:root {
+    --background: #171715;
+    --window: #f4f1eb;
+    --window-header: #e9e6e1;
+    --window-secondary: #efede7;
+
+    --text-dark: #24221f;
+    --text-muted: #716d66;
+    --text-light: #f4f0e8;
+
+    --gold: #c9b184;
+    --sage: #93a69a;
+    --silver: #d5d8d6;
+    --blush: #dfcfc3;
+
+    --border: rgba(50, 45, 38, 0.14);
+    --shadow: 0 28px 80px rgba(0, 0, 0, 0.4);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--text-light);
+    font-family: "DM Sans", sans-serif;
+}
+
+button,
+a {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}

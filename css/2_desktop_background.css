@@ -1,0 +1,29 @@
+.desktop {
+    position: relative;
+    min-height: 180vh;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 55% 45%,
+            #282723 0%,
+            #1a1a18 50%,
+            #131312 100%
+        );
+}
+
+/* Subtle dotted texture */
+
+.desktop::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    opacity: 0.18;
+
+    background-image:
+        radial-gradient(#888 0.6px, transparent 0.6px);
+
+    background-size: 5px 5px;
+}

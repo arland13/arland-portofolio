@@ -1,0 +1,136 @@
+.workspace {
+    position: absolute;
+    z-index: 1;
+
+    top: 100px;
+    right: 28px;
+
+    width: 250px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.right-card {
+    padding: 23px;
+
+    border-radius: 20px;
+    background: var(--window);
+    color: var(--text-dark);
+
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.card-label,
+.eyebrow {
+    color: #8a7655;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.right-card h2 {
+    margin: 13px 0 7px;
+    font-size: 16px;
+}
+
+.right-card p {
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.activity-line {
+    margin-top: 16px;
+
+    color: #777168;
+    font-size: 11px;
+}
+
+.mini-dot {
+    margin-right: 5px;
+    background: #87a08b;
+}
+
+
+/* Decorative mini chart */
+
+.mini-chart {
+    height: 54px;
+    margin-top: 16px;
+
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+
+    border-bottom: 1px solid #ddd6c9;
+}
+
+.mini-chart span {
+    flex: 1;
+
+    border-radius: 4px 4px 0 0;
+    background: #b5a17b;
+}
+
+.mini-chart span:nth-child(1) {
+    height: 35%;
+}
+
+.mini-chart span:nth-child(2) {
+    height: 57%;
+}
+
+.mini-chart span:nth-child(3) {
+    height: 43%;
+}
+
+.mini-chart span:nth-child(4) {
+    height: 80%;
+}
+
+.mini-chart span:nth-child(5) {
+    height: 66%;
+}
+
+.mini-chart span:nth-child(6) {
+    height: 100%;
+}
+
+.text-link {
+    padding-top: 13px;
+
+    border: none;
+    background: none;
+
+    color: #715e40;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.text-link:hover {
+    color: #a1814f;
+}
+
+.shortcuts-card {
+    padding: 20px;
+}
+
+.shortcuts-card button {
+    width: 100%;
+    padding: 12px 0;
+
+    border: none;
+    border-bottom: 1px solid var(--border);
+    background: none;
+
+    color: #4f4a42;
+    font-size: 12px;
+    text-align: left;
+}
+
+.shortcuts-card button:hover {
+    color: #9b7e4f;
+}

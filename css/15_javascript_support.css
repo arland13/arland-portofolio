@@ -1,0 +1,5 @@
+/* JavaScript adds this class to inactive windows */
+
+.hidden {
+    display: none !important;
+}

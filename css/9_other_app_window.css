@@ -1,0 +1,50 @@
+.app-window {
+    top: 13%;
+
+    min-height: 0;
+    max-height: 76vh;
+
+    overflow: auto;
+}
+
+.app-body {
+    padding: 34px 42px 42px;
+}
+
+.app-body .eyebrow {
+    margin-bottom: 15px;
+}
+
+.app-body > h2 {
+    font-size: 36px;
+}
+
+.app-body > p:not(.eyebrow) {
+    max-width: 750px;
+    margin-bottom: 14px;
+
+    color: #716b62;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+
+/* About tags */
+
+.tag-row {
+    margin-top: 24px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.tag-row span {
+    padding: 9px 12px;
+
+    border-radius: 8px;
+    background: #e7e1d6;
+
+    color: #5e5548;
+    font-size: 12px;
+}

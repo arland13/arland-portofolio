@@ -1,0 +1,757 @@
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) and (min-width: 761px) {
+    .desktop {
+    position: relative;
+    min-height: 210vh;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 55% 45%,
+            #282723 0%,
+            #1a1a18 50%,
+            #131312 100%
+        );
+    }
+
+    .arland-potrait {
+    position: absolute;
+    z-index: 1;
+
+    height: auto;
+    width: 100%;
+    max-width: none;
+
+    top: 28%;
+    right: -70px;
+
+    transform: translateY(-50%);
+    }
+
+    .python-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: auto;
+    height: 160px;
+
+    top: 40%;
+    left: 0px;
+
+    right: auto;
+    transform: none;
+}
+
+.sql-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: auto;
+    height: 160px;
+
+    top: 40%;
+    left: 70px;
+
+    right: auto;
+    transform: none;
+}
+
+.powerbi-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: auto;
+    height: 160px;
+
+    top: 40%;
+    left: 140px;
+
+    right: auto;
+    transform: none;
+}
+
+.dbt-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: auto;
+    height: 160px;
+
+    top: 40%;
+    left: 210px;
+
+    right: auto;
+    transform: none;
+}
+
+.excel-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: auto;
+    height: 160px;
+
+    top: 39%;
+    left: 280px;
+
+    right: auto;
+    transform: none;
+    }
+
+.hero-text {
+    position: absolute;
+    z-index: 2;
+
+    top: 20%;
+    left: 2%;
+
+    transform: translateY(-50%);
+
+    width: 45%;
+}
+.hero-text h1 {
+    position: absolute;
+    margin: 0 0 16px;
+
+    font-size: clamp(30px, 4vw, 30px);
+    line-height: 1.1;
+    color: var(--text-dark);
+    bottom: -40px;
+}
+
+.hero-text p {
+    position: absolute;
+    margin: 0;
+
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--text-dark);
+    max-width: 300px;
+    bottom: -80px;
+}
+
+.capability-strip {
+    position: absolute;
+    z-index: 6;
+
+    height: 20%;
+    width: auto;
+
+    left: 28px;
+    right: 28px;
+    bottom: 24px;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+
+    padding: 20px 14px;
+
+    border: 1px solid rgba(190, 166, 125, 0.16);
+    border-radius: 26px;
+
+    background: rgba(255, 252, 245, 0.95);
+    box-shadow: 0 8px 24px rgba(65, 53, 34, 0.08);
+    }
+
+.capability-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    min-width: 0;
+    padding: 0 14px;
+}
+
+.capability-item + .capability-item {
+    border-left: 1px solid #e1d9cb;
+}
+
+.capability-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 0px;
+    height: 30px;
+
+    color: #bf9136;
+}
+
+.capability-icon_1 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 0px;
+    height: 30px;
+
+    color: #bf9136;
+}
+
+.capability-icon_2 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 0px;
+    height: 30px;
+
+    color: #bf9136;
+}
+
+.capability-icon_3 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 0px;
+    height: 30px;
+
+    color: #bf9136;
+}
+
+.capability-icon_4 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 0px;
+    height: 30px;
+
+    color: #bf9136;
+}
+
+.capability-icon_1 svg {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: auto;
+    left: 0px;
+    right: auto;
+    top: 30px;
+    bottom: auto;
+}
+
+.capability-icon_2 svg {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: auto;
+    left: 150px;
+    right: auto;
+    top: 30px;
+    bottom: auto;
+}
+
+.capability-icon_3 svg {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: auto;
+    left: 280px;
+    right: auto;
+    top: 30px;
+    bottom: auto;
+}
+
+.capability-icon_4 svg {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: auto;
+    left: 410px;
+    right: auto;
+    top: 30px;
+    bottom: auto;
+}
+
+.capability-icon svg {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: auto;
+    left: auto;
+    right: auto;
+}
+
+.capability-text h3 {
+    margin: 0 0 5px;
+
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.3;
+
+    color: var(--text-dark);
+}
+
+.capability-text_1 h3 {
+    position: absolute;
+    margin: 0 0 5px;
+
+    top: 30px;
+    bottom: auto;
+    left: 30px;
+    right: auto;
+
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.3;
+
+    color: var(--text-dark);
+    font-size: 12px;
+}
+
+.capability-text_2 h3 {
+    position: absolute;
+    margin: 0 0 5px;
+
+    top: 30px;
+    bottom: auto;
+    left: 180px;
+    right: auto;
+
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.3;
+
+    color: var(--text-dark);
+    font-size: 12px;
+}
+
+.capability-text_3 h3 {
+    position: absolute;
+    margin: 0 0 5px;
+
+    top: 30px;
+    bottom: auto;
+    left: 300px;
+    right: auto;
+
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.3;
+
+    color: var(--text-dark);
+    font-size: 12px;
+}
+
+.capability-text_4 h3 {
+    position: absolute;
+    margin: 0 0 5px;
+
+    top: 30px;
+    bottom: auto;
+    left: 430px;
+    right: auto;
+
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.3;
+
+    color: var(--text-dark);
+    font-size: 12px;
+}
+
+.capability-text p {
+    margin: 0;
+
+    font-size: 11px;
+    line-height: 1.55;
+
+    color: #5e5a53;
+}
+
+.capability-text_1 p {
+    position: absolute;
+    margin: 0;
+
+    font-size: 11px;
+    line-height: 1.1;
+
+    left: 30px;
+    bottom: 30px;
+    top: auto;
+
+    color: #5e5a53;
+}
+
+.capability-text_2 p {
+    position: absolute;
+    margin: 0;
+
+    font-size: 11px;
+    line-height: 1.1;
+
+    left: 150px;
+    bottom: 30px;
+    top: auto;
+
+    color: #5e5a53;
+}
+
+.capability-text_3 p {
+    position: absolute;
+    margin: 0;
+
+    font-size: 11px;
+    line-height: 1.1;
+
+    left: 300px;
+    bottom: 20px;
+    top: auto;
+
+    color: #5e5a53;
+}
+
+.capability-text_4 p {
+    position: absolute;
+    margin: 0;
+
+    font-size: 11px;
+    line-height: 1.1;
+
+    left: 430px;
+    bottom: 30px;
+    top: auto;
+
+    color: #5e5a53;
+}
+
+.hero-buttons {
+    position: absolute;
+    z-index: 4;
+
+    top: 65%;
+    left: 5%;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+}
+
+@media screen and (max-width: 760px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .desktop {
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+        min-height: 30vh;
+    }
+
+    /* Navigation */
+    .menubar {
+        width: 100%;
+        height: 54px;
+        padding: 0 14px;
+        gap: 14px;
+        overflow-x: auto;
+    }
+
+    .top-nav {
+        gap: 12px;
+        white-space: nowrap;
+    }
+
+    .top-nav button {
+        font-size: 12px;
+    }
+
+    .status {
+        flex-shrink: 0;
+        gap: 8px;
+        font-size: 0;
+    }
+
+    .status .language {
+        font-size: 11px;
+    }
+
+    .status #clock {
+        display: none;
+    }
+
+    /* Hide desktop sidebar and right cards */
+    .sidebar,
+    .workspace {
+        display: none;
+    }
+
+    /* Application windows */
+    .window {
+        position: relative;
+        top: auto;
+        left: auto;
+
+        width: calc(100% - 24px);
+        max-width: 100%;
+        min-width: 0;
+        min-height: 0;
+
+        margin: 18px auto 105px;
+
+        box-sizing: border-box;
+        border-radius: 19px;
+
+        /* IMPORTANT: Disable desktop animation */
+        animation: none !important;
+        transform: none !important;
+    }
+
+    /* Home layout */
+    .hero-content {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .hero-left {
+        padding: 34px 24px 30px;
+    }
+
+    .identity {
+        gap: 13px;
+    }
+
+    .identity h1 {
+        font-size: clamp(39px, 11vw, 58px);
+    }
+
+    .avatar {
+        width: 48px;
+        height: 48px;
+    }
+
+    .hero-left > h2 {
+        margin: 20px 0;
+        font-size: 13px;
+    }
+
+    .intro {
+        font-size: 14px;
+    }
+
+    .hero-right {
+        padding: 30px 24px;
+        border-top: 1px solid #dfdbd3;
+        border-left: none;
+    }
+
+    .welcome-title {
+        font-size: 30px;
+    }
+
+    /* Other application windows */
+    .app-window {
+        max-height: none;
+        margin-bottom: 105px;
+    }
+
+    .app-body {
+        padding: 27px 22px;
+    }
+
+    .app-body > h2 {
+        font-size: 30px;
+    }
+
+    /* Project cards */
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .project-art {
+        min-height: 110px;
+    }
+
+    /* Toolkit */
+    .toolkit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Bottom dock */
+    .dock {
+        bottom: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        max-width: calc(100% - 24px);
+        gap: 6px;
+        padding: 7px 8px;
+    }
+
+    .dock-app .app-icon {
+        width: 49px;
+        height: 49px;
+        border-radius: 15px;
+    }
+
+    .desktop-footer {
+        display: none;
+    }
+
+    .window-bar {
+        height: 43px;
+    }
+
+    /* Adjust only the logo position on mobile */
+    .brand-mark {
+    position: relative;
+    top: 7px;
+    }
+
+    .arland-potrait {
+        position: absolute;
+
+        top: auto;
+        right: auto;
+        bottom: 160px;
+        left: 50%;
+
+        height: auto;
+        width: 150%;
+        max-width: 200%;
+
+        transform: translateX(-50%);
+    }
+
+    .capability-strip {
+        display: none;
+    }
+
+    .hero-text {
+    position: absolute;
+    z-index: 2;
+
+    top: 20%;
+    left: 2%;
+
+    transform: translateY(-50%);
+
+    width: 45%;
+    }
+
+    .hero-text h1 {
+        position: absolute;
+        top: auto;
+        right: auto;
+        bottom: -187px;
+        left: 0%;
+        margin: 0 0 16px;
+
+        font-size: clamp(26px, 6vw, 43px);
+        line-height: 1.1;
+        color: var(--text-dark);
+    }
+
+    .hero-text p {
+        position: absolute;
+        top: auto;
+        right: auto;
+        bottom: -220px;
+        left: 0%;
+        margin: 0;
+
+        font-size: 13px;
+        line-height: 1.5;
+        color: var(--text-dark);
+        max-width: 300px;
+    }
+
+    .python-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: 150px;
+    height: auto;
+
+    top: 70%;
+    left: -40px;
+
+    right: auto;
+    transform: none;
+    }
+
+.sql-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: 150px;
+    height: auto;
+
+    top: 70%;
+    left: 30px;
+
+    right: auto;
+    transform: none;
+}
+
+.powerbi-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: 150px;
+    height: auto;
+
+    top: 70%;
+    left: 100px;
+
+    right: auto;
+    transform: none;
+}
+
+.dbt-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: 150px;
+    height: auto;
+
+    top: 70%;
+    left: 170px;
+
+    right: auto;
+    transform: none;
+}
+
+.excel-potrait {
+    position: absolute;
+    z-index: 3;
+
+    width: 150px;
+    height: auto;
+
+    top: 70%;
+    left: 240px;
+
+    right: auto;
+    transform: none;
+}
+
+.hero-buttons {
+    position: absolute;
+    z-index: 4;
+
+    top: 70%;
+    left: 1%;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+}
+

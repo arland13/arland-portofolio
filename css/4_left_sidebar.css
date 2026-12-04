@@ -1,0 +1,85 @@
+.sidebar {
+    position: absolute;
+    z-index: 4;
+
+    top: 100px;
+    left: 22px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.side-app {
+    min-width: 72px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+
+    border: none;
+    background: none;
+
+    color: #dedbd4;
+    font-size: 13px;
+}
+
+.app-icon {
+    width: 62px;
+    height: 62px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 19px;
+
+    color: #171614;
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.6),
+        0 8px 18px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.2s ease,
+        filter 0.2s ease;
+}
+
+.gold {
+    background: linear-gradient(140deg, #e0cca1, #aa9065);
+}
+
+.silver {
+    background: linear-gradient(140deg, #f5f4f0, #cfd2d2);
+}
+
+.sage {
+    background: linear-gradient(140deg, #b9c5bd, #7c8c83);
+}
+
+.blush {
+    background: linear-gradient(140deg, #f4e8dc, #cbb8a9);
+}
+
+.app-icon svg {
+    width: 28px;
+    height: 28px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.side-app:hover .app-icon {
+    transform: translateY(-4px);
+    filter: brightness(1.07);
+}
+
+.side-app.active .app-icon {
+    outline: 1px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 3px;
+}

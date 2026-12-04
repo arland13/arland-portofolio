@@ -1,0 +1,79 @@
+.menubar {
+    position: relative;
+    z-index: 20;
+
+    height: 58px;
+    padding: 0 24px;
+
+    display: flex;
+    align-items: center;
+    gap: 28px;
+
+    background: rgba(17, 17, 16, 0.92);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand-mark {
+    width: 100px;
+    height: 100px;
+
+    display: grid;
+    place-items: center;
+
+    border: none;
+    border-radius: 0;
+
+    color: #eee4d0;
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+}
+
+.top-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.top-nav button {
+    padding: 8px 0;
+
+    border: none;
+    background: none;
+
+    color: #e6e2dc;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+.top-nav button:hover {
+    color: var(--gold);
+}
+
+.status {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    color: #c9c5bd;
+    font-size: 12px;
+}
+
+.status-dot,
+.mini-dot {
+    width: 7px;
+    height: 7px;
+
+    display: inline-block;
+
+    border-radius: 50%;
+    background: #7ba9e4;
+}
+
+.language {
+    padding-left: 15px;
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
